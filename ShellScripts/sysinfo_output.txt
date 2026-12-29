@@ -1,0 +1,15 @@
+==========================================
+System Information Report
+Name: Abhishek Mandal | Roll No: 2601010105
+Date: Tue Dec 29 06:28:01 IST 2026
+==========================================
+CPU Model: AMD Athlon Silver 3050U with Radeon Graphics | Cores: 2
+Memory: Total=16.0 GB, Used=7.6 GB
+
+Top 3 Processes by CPU Usage:
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1182    1165    1165      63584  pty0      197609 06:28:01 /usr/bin/head
+     1165     980    1165      49792  pty0      197609 06:28:00 /usr/bin/bash
+     1181    1165    1165      30200  pty0      197609 06:28:01 /usr/bin/sort
+==========================================
+Report generated successfully.
