@@ -1,0 +1,91 @@
+=== 1. ls -la ~ ===
+total 24537
+-rw-r--r-- 1 ABHISHEK MANDAL 197121     6897 Sep 25  2022 -1.14-windows.xml
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 29 06:17 ./
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Jan  6  2025 ../
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Oct  5 13:28 .BigNox/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Mar 22  2023 .Ld9VirtualBox/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Oct 30 11:48 .android/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec  3  2025 .arduinoIDE/
+-rw-r--r-- 1 ABHISHEK MANDAL 197121    23277 Dec 29 06:17 .bash_history
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 28 13:57 .cache/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 29 06:08 .codex/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec  5 15:10 .copilot/
+-rw-r--r-- 1 ABHISHEK MANDAL 197121       72 Dec 27 20:49 .gitconfig
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Feb  9  2026 .idlerc/
+-rw-r--r-- 1 ABHISHEK MANDAL 197121       26 Dec 29 00:53 .lesshst
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec  1 19:16 .vscode/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Jul  5 14:50 .vscode-shared/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 29 06:16 API/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Jan  6  2025 AppData/
+lrwxrwxrwx 1 ABHISHEK MANDAL 197121       40 Jan  6  2025 Application Data -> /c/Users/ABHISHEK MANDAL/AppData/Roaming/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Jan  6  2025 Contacts/
+lrwxrwxrwx 1 ABHISHEK MANDAL 197121       68 Jan  6  2025 Cookies -> /c/Users/ABHISHEK MANDAL/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Mar 28  2025 CrossDevice/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 28 17:58 Desktop/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 29 06:17 DeveloperPortfolio/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 28 13:59 Documents/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 29 04:00 Downloads/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Jan  6  2025 Favorites/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Jan  6  2025 Links/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 29 06:16 Linux/
+lrwxrwxrwx 1 ABHISHEK MANDAL 197121       38 Jan  6  2025 Local Settings -> /c/Users/ABHISHEK MANDAL/AppData/Local/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Jan  6  2025 Music/
+lrwxrwxrwx 1 ABHISHEK MANDAL 197121       34 Jan  6  2025 My Documents -> /c/Users/ABHISHEK MANDAL/Documents/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Jun  2  2023 NCH Software Suite/
+-rw-r--r-- 1 ABHISHEK MANDAL 197121 13107200 Nov 23 11:06 NTUSER.DAT
+-rw-r--r-- 1 ABHISHEK MANDAL 197121  1048576 Dec 11 16:23 NTUSER.DAT{3556548f-822f-11f0-9b04-4cd5775cd8a6}.TxR.0.regtrans-ms
+-rw-r--r-- 1 ABHISHEK MANDAL 197121  1048576 Nov 23 11:06 NTUSER.DAT{3556548f-822f-11f0-9b04-4cd5775cd8a6}.TxR.1.regtrans-ms
+-rw-r--r-- 1 ABHISHEK MANDAL 197121  1048576 Nov 23 11:06 NTUSER.DAT{3556548f-822f-11f0-9b04-4cd5775cd8a6}.TxR.2.regtrans-ms
+-rw-r--r-- 1 ABHISHEK MANDAL 197121    65536 Dec 28 14:15 NTUSER.DAT{3556548f-822f-11f0-9b04-4cd5775cd8a6}.TxR.blf
+-rw-r--r-- 1 ABHISHEK MANDAL 197121    65536 Sep  6  2025 NTUSER.DAT{35565490-822f-11f0-9b04-4cd5775cd8a6}.TM.blf
+-rw-r--r-- 1 ABHISHEK MANDAL 197121   524288 Aug 26  2025 NTUSER.DAT{35565490-822f-11f0-9b04-4cd5775cd8a6}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 ABHISHEK MANDAL 197121   524288 Aug 26  2025 NTUSER.DAT{35565490-822f-11f0-9b04-4cd5775cd8a6}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 ABHISHEK MANDAL 197121    65536 Jan  6  2025 NTUSER.DAT{a4a4758c-cc20-11ef-9afa-d82cc11579ef}.TM.blf
+-rw-r--r-- 1 ABHISHEK MANDAL 197121   524288 Jan  6  2025 NTUSER.DAT{a4a4758c-cc20-11ef-9afa-d82cc11579ef}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 ABHISHEK MANDAL 197121   524288 Jan  6  2025 NTUSER.DAT{a4a4758c-cc20-11ef-9afa-d82cc11579ef}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 ABHISHEK MANDAL 197121       76 Jan  6  2025 NetHood -> /c/Users/ABHISHEK MANDAL/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Mar 28  2023 Nox_share/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Jul  5 14:28 OneDrive/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 29 06:16 Portfolio/
+lrwxrwxrwx 1 ABHISHEK MANDAL 197121       76 Jan  6  2025 PrintHood -> /c/Users/ABHISHEK MANDAL/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+-rw-r--r-- 1 ABHISHEK MANDAL 197121     1078 Dec 29 02:36 README.md
+lrwxrwxrwx 1 ABHISHEK MANDAL 197121       65 Jan  6  2025 Recent -> /c/Users/ABHISHEK MANDAL/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Jan  6  2025 Saved Games/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 29 06:16 Screenshots/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Jan  6  2025 Searches/
+lrwxrwxrwx 1 ABHISHEK MANDAL 197121       65 Jan  6  2025 SendTo -> /c/Users/ABHISHEK MANDAL/AppData/Roaming/Microsoft/Windows/SendTo/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 29 06:16 ShellScripts/
+lrwxrwxrwx 1 ABHISHEK MANDAL 197121       69 Jan  6  2025 Start Menu -> /c/Users/ABHISHEK MANDAL/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 ABHISHEK MANDAL 197121       68 Jan  6  2025 Templates -> /c/Users/ABHISHEK MANDAL/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec  5 14:14 Videos/
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 27 20:37 cse103_lab/
+-rw-r--r-- 1 ABHISHEK MANDAL 197121      300 Oct  5 13:27 d4ac4633ebd6440fa397b84f1bc94a3c.7z
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Dec 29 05:27 developer-portfolio/
+-rw-r--r-- 1 ABHISHEK MANDAL 197121       66 Mar 28  2023 inittk.ini
+-rw-r--r-- 1 ABHISHEK MANDAL 197121       41 Mar 28  2023 inst.ini
+-rw-r--r-- 1 ABHISHEK MANDAL 197121      218 Sep  9 10:41 myfile.py
+-rw-r--r-- 1 ABHISHEK MANDAL 197121  3145728 Jan  6  2025 ntuser.dat.LOG1
+-rw-r--r-- 1 ABHISHEK MANDAL 197121  3145728 Jan  6  2025 ntuser.dat.LOG2
+-rw-r--r-- 1 ABHISHEK MANDAL 197121       20 Jan  6  2025 ntuser.ini
+-rw-r--r-- 1 ABHISHEK MANDAL 197121       45 Mar 28  2023 nuuid.ini
+-rw-r--r-- 1 ABHISHEK MANDAL 197121       53 Mar 28  2023 useruid.ini
+drwxr-xr-x 1 ABHISHEK MANDAL 197121        0 Oct  5 09:26 vmlogs/
+
+=== 2. ps aux | head -10 ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      980     979     980      32728  pty0      197609 06:17:43 /usr/bin/bash
+     1105     980    1104      42360  pty0      197609 06:23:09 /usr/bin/bash
+     1104     980    1104      61472  pty0      197609 06:23:09 /usr/bin/ps
+      979       1     979      14568  ?         197609 06:17:43 /usr/bin/mintty
+
+=== 3. df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  222G  180G   43G  81% /
+
+=== 4. free -h (Memory Usage) ===
+Total Physical Memory:     6,030 MB
+Available Physical Memory: 898 MB
+Virtual Memory: Max Size:  16,848 MB
+Virtual Memory: Available: 3,824 MB
+Virtual Memory: In Use:    13,024 MB
